@@ -14,9 +14,11 @@ Hunter reported that the VR stress habituation paper (In Progress, stage D after
 - **In Progress:** the "Examining Stress Habituation Across Repeated VR Scenario Exposures"
   card was removed (7 cards remain).
 - **PDF archive:** `resources/articles/article_2027_impact_of_repeated_vr_based_law_enforcement_training_on_stress_reactivity.pdf`.
-- **Verification:** `public_output.qmd` rendered locally, and the callout is collapsed
-  (`aria-expanded="false"`). `public_in_progress.qmd` could not render locally because the
-  renv library is missing `rmarkdown` under R 4.6.2. The diff was checked by hand instead:
-  the removal is clean, with 7 headings and 7 trackers. Local `_site/` changes were reverted;
-  CI builds the site.
+- **Render (fixed in a follow-up commit):** `65c5585` was first pushed without rendered `_site/`,
+  on the mistaken belief that CI renders. It does not: `publish.yml` only copies the
+  committed `_site/` to `gh-pages`. Both pages were then rendered with a portable Quarto
+  1.6.42, which matches the rest of `_site/`; the machine's own 1.10/1.11 would mix versions.
+  The render used `RENV_ACTIVATE_PROJECT=FALSE`, because this machine's renv library holds only
+  `renv`. Checks: the callout is collapsed (`aria-expanded="false"`), and In Progress shows
+  7 cards and 7 trackers. The new bootstrap CSS hash differs only in unused bslib rules.
 - `bob.md` was not touched (shared bob/2 card).
