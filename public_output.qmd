@@ -19,6 +19,36 @@ Library](https://hdl.handle.net/10877/23878){target="_blank"}.
 
 # Research Output
 
+## 2027
+
+::: {#pub-2027-repeated-vr-stress .callout-note collapse="true"}
+## Impact of Repeated VR-Based Law Enforcement Training on Stress Reactivity
+
+This study examined what happens to the body's stress response when
+people complete law enforcement virtual reality training more than
+once. Fifty participants were randomly assigned to either a VR active
+shooter scenario or a VR target practice scenario and completed three
+separate training visits, with saliva samples, heart rate, and anxiety
+measured at standardized timepoints each time. Both scenarios raised
+salivary stress markers (alpha-amylase and secretory immunoglobulin A)
+after each exposure, and alpha-amylase concentrations were lower at the
+third visit than the first in both groups, which may reflect growing
+familiarity with the lab and VR procedures rather than habituation to
+the stressor itself. Self-reported anxiety moved differently: it fell
+across visits in the active shooter group but rose from the second to
+the third visit in the target practice group. The findings show that
+VR-based law enforcement training reliably produces an acute stress
+response, while physiological and psychological measures changed
+differently across repeated sessions. This study was conducted in
+collaboration with the MAP Lab at Texas State University.
+
+::: {.rr-journal-label}
+Psychoneuroendocrinology
+:::
+
+[View the article here.](https://doi.org/10.1016/j.psyneuen.2026.108117){.rr-article-pdf target="_blank"}
+:::
+
 ## 2026
 
 ::: {#pub-2026-correctional-officer-mortality .callout-note collapse="true"}

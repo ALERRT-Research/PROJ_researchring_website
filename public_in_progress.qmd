@@ -124,23 +124,6 @@ cat(make_progress_tracker(current_level = "D"))
 
 ------------------------------------------------------------------------
 
-### "Examining Stress Habituation Across Repeated VR Scenario Exposures" 
-
-------------------------------------------------------------------------
-
-#### Synopsis:
-
-This project examined the effects of repeated exposure to stressful virtual reality (VR) scenarios on acute physiological stress responses, with the aim of evaluating whether habituation occurs across multiple exposures. Participants completed three separate scenario days using a VR system, with salivary biomarkers collected at each session to index acute stress reactivity. This study was conducted in collaboration with the MAP Lab at Texas State University.
-
-#### Status:
-
-```{r results='asis'}
-#| echo: false
-cat(make_progress_tracker(current_level = "D"))
-```
-
-------------------------------------------------------------------------
-
 ### "Calibration & validation of a police UoF assessment instrument" 
 
 ------------------------------------------------------------------------
