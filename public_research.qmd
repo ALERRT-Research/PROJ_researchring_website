@@ -18,7 +18,7 @@ That mandate has guided more than a decade of scholarship, producing a growing b
 ```{=html}
 <div class="rr-collective-stats">
   <div class="rr-collective-stat">
-    <div class="rr-collective-stat-num">67</div>
+    <div class="rr-collective-stat-num">69</div>
     <div class="rr-collective-stat-label">Total Publications</div>
   </div>
   <div class="rr-collective-stat">
