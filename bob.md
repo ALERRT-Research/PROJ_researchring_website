@@ -10,7 +10,7 @@ deadline: null
 target: Ongoing — keep content current; add publications, grants, news as they occur
 effort_remaining: as-needed
 weekly_commitment: 1–2h
-last_updated: 2026-11-10
+last_updated: 2026-12-15
 blockers: null
 blocking_others: null
 ---
@@ -29,6 +29,7 @@ blocking_others: null
 
 ## This Week
 
+- 2026-12-15 (Jessie's fork, pending pull request): Operator XR walkthrough (`training_opxr.qmd`) rewritten from Jessie's OP-2 guide, with a tabbed quick guide, updated setup and calibration steps, and a shutdown section. Not yet reviewed by Peter or Hunter.
 - Decision for Peter: the Scholar-stats design conversation with Hunter has been unscheduled since 2026-07-29 — schedule it, or shelve the pipeline and accept the hardcoded banner
 
 ## Upcoming Milestones
