@@ -2,17 +2,23 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.18">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>Operator XR Virtual Reality – Research Ring</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -37,12 +43,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-2a7909330866b3c20f189e72479ef8f7.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-c1a710b87fdbbc261b299828f9835b21.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-dark-a20c4c64c6cd2a6b6d65808e98dfad94.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-a20c4c64c6cd2a6b6d65808e98dfad94.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-353a93b870732eb51c3fcb0845beff90.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -73,6 +77,7 @@ ul.task-list li input[type="checkbox"] {
 <script defer="" src="resources/auth-gate.js"></script>
 
 
+
 <link rel="stylesheet" href="styles.css">
 </head>
 
@@ -84,7 +89,8 @@ ul.task-list li input[type="checkbox"] {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="./index.html" class="navbar-brand navbar-brand-logo">
-    <img src="./resources/alerrt_banner.png" alt="ALERRT Center" class="navbar-logo">
+    <img src="./resources/alerrt_banner.png" alt="ALERRT Center" class="navbar-logo light-content">
+    <img src="./resources/alerrt_banner.png" alt="ALERRT Center" class="navbar-logo dark-content">
     </a>
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Research Ring</span>
@@ -266,31 +272,18 @@ ul.task-list li input[type="checkbox"] {
         <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
-  <ul>
-  <li><a href="#hardware" id="toc-hardware" class="nav-link active" data-scroll-target="#hardware">Hardware</a></li>
+  <ul class="collapse">
+  <li><a href="#quick-guide" id="toc-quick-guide" class="nav-link active" data-scroll-target="#quick-guide">Quick Guide</a></li>
+  <li><a href="#hardware" id="toc-hardware" class="nav-link" data-scroll-target="#hardware">Hardware</a></li>
   <li><a href="#software" id="toc-software" class="nav-link" data-scroll-target="#software">Software</a></li>
   <li><a href="#setup-start" id="toc-setup-start" class="nav-link" data-scroll-target="#setup-start">Setup &amp; Start</a>
   <ul class="collapse">
   <li><a href="#pre-setup" id="toc-pre-setup" class="nav-link" data-scroll-target="#pre-setup">Pre-setup</a></li>
-  <li><a href="#map-the-play-space" id="toc-map-the-play-space" class="nav-link" data-scroll-target="#map-the-play-space">Map the play space</a>
-  <ul class="collapse">
-  <li><a href="#step-1-use-the-laptop-to-clear-the-current-tracking-map-from-the-headset" id="toc-step-1-use-the-laptop-to-clear-the-current-tracking-map-from-the-headset" class="nav-link" data-scroll-target="#step-1-use-the-laptop-to-clear-the-current-tracking-map-from-the-headset">Step 1: Use the laptop to clear the current tracking map from the headset</a></li>
-  <li><a href="#step-2-map-the-area" id="toc-step-2-map-the-area" class="nav-link" data-scroll-target="#step-2-map-the-area">Step 2: Map the area</a></li>
-  <li><a href="#step-3-set-the-floor-height" id="toc-step-3-set-the-floor-height" class="nav-link" data-scroll-target="#step-3-set-the-floor-height">Step 3: Set the floor height</a></li>
-  <li><a href="#step-4-save-export-and-import-the-new-map" id="toc-step-4-save-export-and-import-the-new-map" class="nav-link" data-scroll-target="#step-4-save-export-and-import-the-new-map">Step 4: Save, export, and import the new map</a></li>
-  </ul></li>
-  <li><a href="#turn-on-devices" id="toc-turn-on-devices" class="nav-link" data-scroll-target="#turn-on-devices">Turn on devices</a>
-  <ul class="collapse">
-  <li><a href="#wrist-trackers" id="toc-wrist-trackers" class="nav-link" data-scroll-target="#wrist-trackers">Wrist Trackers</a></li>
-  <li><a href="#equipment" id="toc-equipment" class="nav-link" data-scroll-target="#equipment">Equipment</a></li>
-  </ul></li>
-  <li><a href="#opxr-app" id="toc-opxr-app" class="nav-link" data-scroll-target="#opxr-app">OPXR App</a>
-  <ul class="collapse">
-  <li><a href="#getting-into-the-headset" id="toc-getting-into-the-headset" class="nav-link" data-scroll-target="#getting-into-the-headset">Getting into the headset</a></li>
-  <li><a href="#player-setup" id="toc-player-setup" class="nav-link" data-scroll-target="#player-setup">Player setup</a></li>
-  <li><a href="#starting-a-scenario" id="toc-starting-a-scenario" class="nav-link" data-scroll-target="#starting-a-scenario">Starting a scenario</a></li>
-  <li><a href="#controlling-the-scenario" id="toc-controlling-the-scenario" class="nav-link" data-scroll-target="#controlling-the-scenario">Controlling the scenario</a></li>
-  </ul></li>
+  <li><a href="#power-on-and-connect" id="toc-power-on-and-connect" class="nav-link" data-scroll-target="#power-on-and-connect">Power on and connect</a></li>
+  <li><a href="#map-the-play-space" id="toc-map-the-play-space" class="nav-link" data-scroll-target="#map-the-play-space">Map the play space</a></li>
+  <li><a href="#turn-on-devices" id="toc-turn-on-devices" class="nav-link" data-scroll-target="#turn-on-devices">Turn on devices</a></li>
+  <li><a href="#opxr-app" id="toc-opxr-app" class="nav-link" data-scroll-target="#opxr-app">OPXR App</a></li>
+  <li><a href="#shutting-down" id="toc-shutting-down" class="nav-link" data-scroll-target="#shutting-down">Shutting down</a></li>
   </ul></li>
   <li><a href="#creating-a-scenario" id="toc-creating-a-scenario" class="nav-link" data-scroll-target="#creating-a-scenario">Creating a scenario</a></li>
   <li><a href="#faq" id="toc-faq" class="nav-link" data-scroll-target="#faq">FAQ</a></li>
@@ -319,175 +312,200 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<p>How to set up and run the Operator XR OP-2 kit at ALERRT.</p>
+<ul>
+<li><strong>Done this before?</strong> Use the <a href="#quick-guide">Quick Guide</a>.</li>
+<li><strong>First time?</strong> Start at <a href="#hardware">Hardware</a> and follow each section in order.</li>
+<li><strong>Something not working?</strong> Go to the <a href="#faq">FAQ</a>.</li>
+</ul>
+<p>The user interface and other parts of the kit may change, but setup stays consistent. Check the support app for any issues.</p>
+<section id="quick-guide" class="level1">
+<h1>Quick Guide</h1>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href="">Before you start</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href="">Power on</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-3" role="tab" aria-controls="tabset-1-3" aria-selected="false" href="">New map</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-4-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-4" role="tab" aria-controls="tabset-1-4" aria-selected="false" href="">Run a session</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-5-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-5" role="tab" aria-controls="tabset-1-5" aria-selected="false" href="">Pack up</a></li></ul>
+<div class="tab-content">
+<div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
+<ul class="task-list">
+<li><label><input type="checkbox">All equipment charged (headsets, spare batteries, wrist trackers, and pistol)</label></li>
+<li><label><input type="checkbox">Green gas for the pistol</label></li>
+<li><label><input type="checkbox">Colored painting tape, if the room is plain or has reflective floors</label></li>
+</ul>
+</div>
+<div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
+<ul class="task-list">
+<li><label><input type="checkbox">Laptop on and plugged in</label></li>
+<li><label><input type="checkbox">Router on, legs open and facing upward</label></li>
+<li><label><input type="checkbox">Laptop, headsets, and instructor tablet all on <strong>ALERRT1</strong></label></li>
+</ul>
+</div>
+<div id="tabset-1-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-3-tab">
+<p><strong>Only do this for a new area.</strong></p>
+<ul class="task-list">
+<li><label><input type="checkbox">Headset to laptop by USB. In VB Console &gt; Device Settings: connection method <strong>USB</strong>, then <strong>Clear Tracking Map</strong></label></li>
+<li><label><input type="checkbox">Unplug, and within about 10 seconds point the headset toward “North”; let it boot</label></li>
+<li><label><input type="checkbox">Walk the room slowly to map it, then one final lap</label></li>
+<li><label><input type="checkbox">In the headset: Settings &gt; Boundary &gt; reset Floor height</label></li>
+<li><label><input type="checkbox">Face “North” and hold the power button 5 full seconds (lights waterfall off) to save the map</label></li>
+<li><label><input type="checkbox">Reconnect by USB, power on, <strong>Export</strong>, and rename the map</label></li>
+<li><label><input type="checkbox">Load the map: Groups tab &gt; double click your group &gt; double click the Map version numbers &gt; Browse &gt; pick the map &gt; Apply (one headset only? Skip this)</label></li>
+</ul>
+<p><strong>Same area as last time?</strong> Skip this tab and go to <strong>Run a session</strong>.</p>
+<p><strong>Going back to an area you already mapped?</strong> Do not make a new map. Go to Groups tab &gt; double click your group &gt; double click the Map version numbers &gt; Browse &gt; pick the saved map &gt; Apply, then wait for the headset(s) to update.</p>
+</div>
+<div id="tabset-1-4" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-4-tab">
+<ul class="task-list">
+<li><label><input type="checkbox">Turn on both wrist trackers (L/R button)</label></li>
+<li><label><input type="checkbox">Fill the pistol magazine with green gas (can upside down, 2–3 seconds), load it, and cock the gun</label></li>
+<li><label><input type="checkbox">Turn on the pistol and any other equipment you will use (green light; touch the grip screw for blue)</label></li>
+<li><label><input type="checkbox">OPXR settings: start-area requirement ON, Weapons OFF unless every item is on</label></li>
+<li><label><input type="checkbox">Brief the participant: hand trackers, warehouse, no running, and stay in the boundary (only what the study allows)</label></li>
+<li><label><input type="checkbox">“OK” pinch to open OP-2, then gaze into the “Look here” box</label></li>
+<li><label><input type="checkbox">Fit the headset: loosen fully, participant puts it on, tighten until they say it is secure</label></li>
+<li><label><input type="checkbox">Both trackers on: hand tracker on the right hand, rifle tracker on the left, no matter which hand is dominant</label></li>
+<li><label><input type="checkbox">Tablet: set up the player</label></li>
+<li><label><input type="checkbox">Ask which hand they shoot with and set the pistol to that hand in the User tab</label></li>
+<li><label><input type="checkbox">Calibrate the pistol: participant looks at their feet until the bubble fills, then shoots the three crosshairs</label></li>
+<li><label><input type="checkbox">Participant in the square, colored start area, pistol holstered or handed over after load</label></li>
+<li><label><input type="checkbox">Launch the scene and control NPCs from the radial menu</label></li>
+<li><label><input type="checkbox">Press <strong>End</strong> and <strong>save</strong> the after-action review (every participant)</label></li>
+</ul>
+</div>
+<div id="tabset-1-5" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-5-tab">
+<ul class="task-list">
+<li><label><input type="checkbox">Headset, wrist trackers, pistol, taser, and OC spray off (hold each power button until the lights go out)</label></li>
+<li><label><input type="checkbox">Empty the green gas from the magazine (brown button), with the end opposite the fill valve pointed away from you</label></li>
+<li><label><input type="checkbox">Laptop shut down, router unplugged</label></li>
+<li><label><input type="checkbox">Chargers back in their storage boxes</label></li>
+<li><label><input type="checkbox">Each item back in its foam cutout in the Pelican case</label></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 <section id="hardware" class="level1">
 <h1>Hardware</h1>
-<ul>
-<li><p>Headset: VIVE Focus 3</p></li>
-<li><p>Wrist Tracker: VIVE Wrist Tracker</p></li>
-<li><p>Wands:<br>
-Controller for VIVE XR/Focus Series (L)<br>
-Controller for VIVE XR/Focus Series (R)</p></li>
-</ul>
+<p>Everything is kept in <strong>one Pelican case</strong>, with foam cutouts for most of the equipment.</p>
+<style>
+.compact-table .table { font-size: 0.85rem; margin-bottom: 0.75rem; }
+.compact-table .table thead th,
+.compact-table .table tbody td { padding: 0.2rem 0.75rem; line-height: 1.35; }
+.compact-table .table p { margin: 0; }
+</style>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>What’s in the kit
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<div class="compact-table">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 88%">
+<col style="width: 12%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Item</th>
+<th style="text-align: left;">Qty</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Headset: VIVE Focus 3</td>
+<td style="text-align: left;">2</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Headset batteries</td>
+<td style="text-align: left;">4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Wrist tracker: VIVE Wrist Tracker</td>
+<td style="text-align: left;">4</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Pistol (Glock), runs on green gas</td>
+<td style="text-align: left;">2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Wands (ring controllers): Controller for VIVE XR/Focus Series (L) and (R)</td>
+<td style="text-align: left;">4</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Taser</td>
+<td style="text-align: left;">2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">OC spray</td>
+<td style="text-align: left;">2</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Laptop (runs the VB Console app)</td>
+<td style="text-align: left;">1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Instructor tablet (runs the OPXR app)</td>
+<td style="text-align: left;">1</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Router (hexagon shaped, network <strong>ALERRT1</strong>)</td>
+<td style="text-align: left;">1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">USB cable for headset to laptop (green tape)</td>
+<td style="text-align: left;">1</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Charging dock for headset batteries</td>
+<td style="text-align: left;">1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Charging cords for the pistols and wrist trackers</td>
+<td style="text-align: left;">Several</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>ALERRT has rifles for the system, but they are not stored in the kit.</p>
+</div>
+</div>
+</div>
 </section>
 <section id="software" class="level1">
 <h1>Software</h1>
-<p>The tablet will always ask you to update when powering on, there is no need to.</p>
-<p>Any updates available will be handled by OPXR.</p>
+<ul>
+<li><strong>VB Console (VBC):</strong> runs on the laptop. Used for headset settings and maps.</li>
+<li><strong>OPXR app:</strong> runs on the instructor tablet. Used to set up players and run scenarios.</li>
+<li><strong>OP-2 app:</strong> runs in the headset. Used to join the session.</li>
+</ul>
+<p>The tablet will always ask you to update when powering on. There is no need to. Any updates available will be handled by OPXR.</p>
 </section>
 <section id="setup-start" class="level1">
 <h1>Setup &amp; Start</h1>
 <section id="pre-setup" class="level2">
 <h2 class="anchored" data-anchor-id="pre-setup">Pre-setup</h2>
+<ol type="1">
+<li>Make sure all equipment is charged.</li>
+<li>Make sure you have green gas for the pistol.</li>
+<li>Bring several colors of painting tape. If the room is plain (few recognizable patterns, reflective floors, or little furniture or wall decor), mark the floor and walls with it.</li>
+</ol>
+</section>
+<section id="power-on-and-connect" class="level2">
+<h2 class="anchored" data-anchor-id="power-on-and-connect">Power on and connect</h2>
+<ol type="1">
+<li>Turn on the laptop and plug it in so it does not shut down during mapping. Most power cords in the kit are labeled.</li>
+<li>Plug in the router (hexagon shaped) and open its legs facing upward.</li>
+<li>Connect the laptop to <strong>ALERRT1</strong> (the router’s Wi-Fi), not another Wi-Fi network.</li>
+<li>Power on a headset: hold the button on the back for about 5 seconds until white lights appear.
 <ul>
-<li>Ensure all equipment is charged.</li>
-<li>Ensure you have extra CO2 canisters.</li>
-<li>Turn on router, headsets, instructor tablet, and laptop.</li>
-<li>MAKE SURE they are all on the same WiFi signal from the router.</li>
-<li>Always have some various colors of masking tape on hand if the room seems very bland, has few recognizable patterns, reflective floors, furniture, wall decor, etc.</li>
-</ul>
-</section>
-<section id="map-the-play-space" class="level2">
-<h2 class="anchored" data-anchor-id="map-the-play-space">Map the play space</h2>
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Tip
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>If you are setting up a <strong>NEW</strong> play area start here, otherwise, turn everything on and play!</p>
-</div>
-</div>
-<section id="step-1-use-the-laptop-to-clear-the-current-tracking-map-from-the-headset" class="level3">
-<h3 class="anchored" data-anchor-id="step-1-use-the-laptop-to-clear-the-current-tracking-map-from-the-headset">Step 1: Use the laptop to clear the current tracking map from the headset</h3>
-<ol type="1">
-<li><p>Open VBC on the laptop and connect the headset.</p></li>
-<li><p>Select “Device Settings” and wait for the “Clear Tracking Map” button to be visible. Press it and wait for a success message.</p></li>
-</ol>
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Tip
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>It is helpful to have the laptop and headset with you while in the center of the play space <strong>BEFORE</strong> accepting the success message. It will immediately begin booting up the headset.</p>
-</div>
-</div>
-<ol start="3" type="1">
-<li>Accept the success message and disconnect the headset. Allow the headset to boot and place you in the lobby. You can remove the headset.</li>
-</ol>
-</section>
-<section id="step-2-map-the-area" class="level3">
-<h3 class="anchored" data-anchor-id="step-2-map-the-area">Step 2: Map the area</h3>
-<ol type="1">
-<li>Remove the headset and “paint” the room. Slowly walking through your space, let the front of the headset “see” where you are, what’s on the ground, what’s on the walls.</li>
-</ol>
-</section>
-<section id="step-3-set-the-floor-height" class="level3">
-<h3 class="anchored" data-anchor-id="step-3-set-the-floor-height">Step 3: Set the floor height</h3>
-<ol type="1">
-<li>Put the headset on, navigate to Settings &gt; Boundary &gt; Reset Floor Level &gt; Reset. Follow the steps shown.</li>
-</ol>
-</section>
-<section id="step-4-save-export-and-import-the-new-map" class="level3">
-<h3 class="anchored" data-anchor-id="step-4-save-export-and-import-the-new-map">Step 4: Save, export, and import the new map</h3>
-<ol type="1">
-<li>Power off the headset. Wait a few seconds. Power the headset back on. Plug it back into the laptop.</li>
-<li>In the laptop VBC program go to device settings and wait for the export button to appear, then select it.</li>
-<li>Rename the new map to something applicable.</li>
-<li>For single-person scenarios, with only one headset being used, you can just jump into scenarios. There is no need to push the map to the headset not being used.</li>
-<li>Now, you can either import the new map to a device group that has been created. Or, you can import the map into the headsets directly.
-<ul>
-<li>For groups: navigate to the group tab, double click your group, and assign your new map with the browse button under map version. Now, make sure your map version numbers all match.</li>
-<li>For direct upload: navigate to the enroll tab, select your map under import map, and import.</li>
+<li>No lights? Check the battery. Spare batteries can charge on the dock the whole time.</li>
 </ul></li>
-</ol>
-</section>
-</section>
-<section id="turn-on-devices" class="level2">
-<h2 class="anchored" data-anchor-id="turn-on-devices">Turn on devices</h2>
-<section id="wrist-trackers" class="level3">
-<h3 class="anchored" data-anchor-id="wrist-trackers">Wrist Trackers</h3>
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Tip
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Most of the time I have only needed one wrist tracker for what we were doing, you can change what the dominant hand is in the OPXR app.</p>
-</div>
-</div>
-<p>Press the L/R button on top of the tracker. If your wrist trackers were paired last time you used the set, they will remain paired. These also sleep and turn off on their own.</p>
-</section>
-<section id="equipment" class="level3">
-<h3 class="anchored" data-anchor-id="equipment">Equipment</h3>
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Tip
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Most of the time I only ever used the pistol, so that was the only item I would need to turn on. In this case, just go to the settings in the OPXR app and turn Launch Requirements &gt; Weapons &gt; OFF.</p>
-</div>
-</div>
-<p>Turn on the equipment you will be using. Between use, I turn these items off to save battery.</p>
-</section>
-</section>
-<section id="opxr-app" class="level2">
-<h2 class="anchored" data-anchor-id="opxr-app">OPXR App</h2>
-<p>In the app settings you will be able to adjust plenty of things. The most important and frequently used are:</p>
-<ol type="1">
-<li><p>The physical space: I usually leave this alone set at a large number and artificially measure and adjust the space through the “space offset”. The space offset will allow you to shift and rotate your virtual environment to fit your needs.</p></li>
-<li><p>Launch requirements: This is the setting I mentioned earlier in the tip box. Here, I usually kept the start area requirement enabled, but disabled the weapons. This is because I wasn’t using ALL of the equipment available or currently paired to the headset, which, without turning on each item, would block launching scenarios.</p></li>
-</ol>
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Tip
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>There is also a menu for setting up player and NPC health points which proved to be useful. I typically would give players infinite HP so that the scene could continue until I wanted it to end, instead of the player “dying”.</p>
-</div>
-</div>
-<section id="getting-into-the-headset" class="level3">
-<h3 class="anchored" data-anchor-id="getting-into-the-headset">Getting into the headset</h3>
-<p>Use your hands as controllers and make an “o.k.” (👌) hand gesture to select the OP-2 app in the VIVE library. The pinch motion with your pointer and thumb is what makes the selection. You should see a black zone with the tablet name (ALERRT) in a white box. Move the cursor with your gaze into the box, and fill it to select the session.</p>
-</section>
-<section id="player-setup" class="level3">
-<h3 class="anchored" data-anchor-id="player-setup">Player setup</h3>
-<p>When a headset joins your session you will see their user pop up in the tablet. They will have a menu available to adjust their player model, equipment, dominant hand, etc. Now, place a wrist tracker onto their dominant hand. I would usually just use one tracker, and adjust hand dominance in the user settings after they joined a session.</p>
-<ol type="1">
-<li>Calibrate the pistol to the wrist tracker by using one of the user drop down menus to enable pass-through mode.</li>
-<li>Instruct them to just aim at the wall, keeping the pistol sights aligned and level.</li>
-<li>In another drop down menu, IF the wrist tracker and gun are on and working with a proper grip, you will be able to select the calibrate button.</li>
-<li>Done. Now turn off pass-through.</li>
-</ol>
-</section>
-<section id="starting-a-scenario" class="level3">
-<h3 class="anchored" data-anchor-id="starting-a-scenario">Starting a scenario</h3>
-<p>Now, just select a scenario. They are all customizable as well.</p>
-<ol type="1">
-<li>Instruct the participant to look around for a colored start area. The scenario description will show you the color and type of start area. They must stand in this box.</li>
-<li>You have two options: if working with police who have holsters, or people with pockets, tell them to either holster the gun or pocket it. OR, hold onto the pistol for them until the scene starts. After the scene begins, hand them the gun.</li>
+<li>Turn on the instructor tablet and make sure it is on <strong>ALERRT1</strong> too.</li>
 </ol>
 <div class="callout callout-style-default callout-important callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -499,137 +517,571 @@ Important
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>If you hold the gun while the scene loads, it will not populate in your hand correctly when the scene begins. If there is an issue immediately after loading with the gun not appearing, just instruct them to re-grip the gun.</p>
+<p>The laptop, headsets, and instructor tablet must all be on <strong>ALERRT1</strong>. Devices sometimes switch networks on their own. Check this first if anything will not connect.</p>
 </div>
 </div>
-<ol start="3" type="1">
+</section>
+<section id="map-the-play-space" class="level2">
+<h2 class="anchored" data-anchor-id="map-the-play-space">Map the play space</h2>
+<p>Only do this when setting up a <strong>NEW</strong> play area. Same area as last time? Turn everything on and go to <a href="#turn-on-devices">Turn on devices</a>.</p>
+<p>Going back to an area you already mapped? See <a href="#switch-back-to-a-saved-map">Switch back to a saved map</a>.</p>
+<section id="step-1-clear-the-old-tracking-map" class="level3">
+<h3 class="anchored" data-anchor-id="step-1-clear-the-old-tracking-map">Step 1: Clear the old tracking map</h3>
+<ol type="1">
+<li>Connect the headset to the laptop with the green-tape USB cable.</li>
+<li>Open <strong>VB Console</strong> and select <strong>Device Settings</strong> on the left.</li>
+<li>Set <strong>Device connection method</strong> to <strong>USB</strong>.</li>
+<li>Wait for the <strong>Clear Tracking Map</strong> button to be visible. Select it and wait for the success message.</li>
+<li>Accept the message and unplug the USB cable.</li>
+</ol>
+</section>
+<section id="step-2-map-the-area" class="level3">
+<h3 class="anchored" data-anchor-id="step-2-map-the-area">Step 2: Map the area</h3>
+<ol type="1">
+<li>Within about 10 seconds of unplugging, point the headset toward where you want “North”. This is where the menu will appear <strong>every time</strong> this map is loaded.</li>
+<li>Let the headset fully boot and place the menu.</li>
+<li>“Paint” the room. Walk the edges slowly, waving the headset up and down so the front of it sees what is on the floor and walls.</li>
+<li>At each corner and edge, point the headset toward the center of the room.</li>
+<li>Make one final lap, then return to where you can see the menu.</li>
+</ol>
+</section>
+<section id="step-3-set-the-floor-height" class="level3">
+<h3 class="anchored" data-anchor-id="step-3-set-the-floor-height">Step 3: Set the floor height</h3>
+<ol type="1">
+<li>Put the headset on. Pinch your index finger and thumb to select <strong>Settings</strong>.</li>
+<li>Select <strong>Boundary</strong>, then reset <strong>Floor height</strong>.</li>
+<li>In the see-through view, select <strong>Reset</strong>.</li>
+<li>Push the arrow down to the floor. Do this physically: move your hand as if you are pushing down on the barrier until you tap the real ground.</li>
+<li>Select <strong>Apply</strong>.</li>
+</ol>
+</section>
+<section id="step-4-save-export-and-import-the-new-map" class="level3">
+<h3 class="anchored" data-anchor-id="step-4-save-export-and-import-the-new-map">Step 4: Save, export, and import the new map</h3>
+<ol type="1">
+<li>Face the menu (“North”) and hold the power button 5 full seconds until the lights waterfall off. This saves the map.</li>
+<li>Plug the headset back into the laptop.</li>
+<li>Power it on. In VB Console, go to <strong>Device Settings</strong>, wait for the <strong>Export</strong> button to appear, and select it.</li>
+<li>Wait for the success message. If it fails, redo the map from <a href="#step-1-clear-the-old-tracking-map">Step 1</a>.</li>
+<li>In the <strong>Maps</strong> tab, rename the map by location or purpose.</li>
+<li>Load the map onto the headsets:
+<ul>
+<li><strong>One headset only:</strong> skip this and go to scenarios. There is no need to push the map to a headset that is not being used.</li>
+<li><strong>Group:</strong> Groups tab &gt; double click your group (or create one) &gt; double click the numbers under <strong>Map version</strong> &gt; <strong>Browse</strong> &gt; choose the map &gt; <strong>Apply</strong>. Make sure all map version numbers match.</li>
+<li><strong>Direct:</strong> Enroll tab &gt; <strong>Import map</strong> &gt; choose the map &gt; import.</li>
+</ul></li>
+</ol>
+</section>
+<section id="switch-back-to-a-saved-map" class="level3">
+<h3 class="anchored" data-anchor-id="switch-back-to-a-saved-map">Switch back to a saved map</h3>
+<p>If you already mapped and exported a location, you do not need to map it again. Load the saved map instead.</p>
+<ol type="1">
+<li>Open <strong>VB Console</strong> on the laptop. Make sure the headset(s) are on and connected to <strong>ALERRT1</strong>.</li>
+<li>Go to the <strong>Groups</strong> tab and double click the group you want.
+<ul>
+<li>You can use the same group over and over. We use the <strong>Research</strong> group and simply change the map as needed.</li>
+</ul></li>
+<li>Double click the numbers under <strong>Map version</strong>.</li>
+<li>Select <strong>Browse</strong> in the <strong>Map version</strong> row.</li>
+<li>Choose the map you want, then select <strong>Apply</strong>.</li>
+<li>Wait until the headset(s) finish updating to that map before you start.</li>
+</ol>
+<p><em>Example: you mapped two locations and are using Map 2, but need to go back to Map 1. Open your group, select <strong>Browse</strong> in the Map version row, choose Map 1, and select <strong>Apply</strong>. The devices will update to it.</em></p>
+</section>
+</section>
+<section id="turn-on-devices" class="level2">
+<h2 class="anchored" data-anchor-id="turn-on-devices">Turn on devices</h2>
+<section id="wrist-trackers" class="level3">
+<h3 class="anchored" data-anchor-id="wrist-trackers">Wrist trackers</h3>
+<ol type="1">
+<li>Press the L/R button on top of each tracker.</li>
+<li>Trackers paired last session stay paired. They sleep on their own, but turn them off at the end of the session (see <a href="#shutting-down">Shutting down</a>).</li>
+</ol>
+<p><strong>Which hand</strong></p>
+<p>The system works best with both trackers on, one on each hand.</p>
+<ul>
+<li><strong>Hand tracker:</strong> always goes on the <strong>right</strong> hand.</li>
+<li><strong>Rifle tracker:</strong> always goes on the <strong>left</strong> hand.</li>
+<li>This does not change with the participant’s dominant hand.</li>
+<li>Loop the tracker strap around either the <strong>pinky</strong> or the <strong>thumb</strong>.</li>
+<li>Whichever digit you use, turn the tracker so its <strong>thicker part faces the person wearing it</strong>. Which way you turn it depends on the digit you choose.</li>
+</ul>
+</section>
+<section id="equipment" class="level3">
+<h3 class="anchored" data-anchor-id="equipment">Equipment</h3>
+<p>Turn on only the equipment you will use. To save battery, turn it off only when it will sit unused for a long time. You do not need to turn it off during short breaks.</p>
+<p>Only using the pistol? In the OPXR app settings, set Launch Requirements &gt; Weapons &gt; OFF. Otherwise, scenarios will not launch until every paired item is on.</p>
+</section>
+<section id="pistol-glock" class="level3">
+<h3 class="anchored" data-anchor-id="pistol-glock">Pistol (Glock)</h3>
+<p>The pistol runs on <strong>green gas</strong>, the standard for this kit. It will not fire without gas in the magazine.</p>
+<p>The pistol can also take a CO2 cartridge, but green gas is the supported method here.</p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>How to fill the magazine with green gas
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li><strong>Remove the magazine.</strong> With the gun pointed away from you, press the ridged button on the left side of the gun and release the magazine.</li>
+<li><strong>Take off the bottom cover.</strong> The bottom of the magazine has a plastic cover marked “GLOCK”. Push the spring down using the plastic slider, then slide the cover off.</li>
+<li><strong>Find the fill valve.</strong> With the cover off, you will see a metal needle. This is where the green gas can connects.</li>
+<li><strong>Fill it.</strong> Hold the green gas can <strong>upside down</strong>, line its nozzle up with the needle, and press it into the magazine for <strong>2–3 seconds</strong> until it has enough pressure. If the two are not lined up, gas will not go in.</li>
+<li><strong>Replace the cover.</strong> Slide the plastic cover back on the same way it came off.</li>
+<li><strong>Load the magazine</strong> back into the gun.</li>
+<li><strong>Cock the gun.</strong> It must be cocked before it will fire after a refill.</li>
+</ol>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Important
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Empty the green gas at the end of <strong>every</strong> session. See <a href="#shutting-down">Shutting down</a>.</p>
+</div>
+</div>
+<p><strong>Turn on and connect the pistol</strong></p>
+<ol type="1">
+<li><strong>Turn it on:</strong> hold down the small button by the light on the bottom of the gun until the light turns <strong>green</strong>. (Hold the same button to turn it off.)</li>
+<li><strong>Check it is working:</strong> touch the conductive screw on the grip. The light turns <strong>blue</strong>, which means the pistol is trying to appear in VR.</li>
+</ol>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 14%">
+<col style="width: 85%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Light</th>
+<th style="text-align: left;">Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Off</td>
+<td style="text-align: left;">Pistol is off</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Green</td>
+<td style="text-align: left;">On</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Blue</td>
+<td style="text-align: left;">Conductive screw touched; pistol is connecting to VR</td>
+</tr>
+</tbody>
+</table>
+<p>The pistol should connect to the system automatically. If it does not:</p>
+<ol type="1">
+<li>Make sure it is charged.</li>
+<li>Make sure it is turned on (green light).</li>
+<li>Reconnect it through the headset. See “Issues with pistol / equipment not connecting” in the <a href="#faq-equipment">FAQ</a>.</li>
+</ol>
+</section>
+<section id="taser-and-oc-spray" class="level3">
+<h3 class="anchored" data-anchor-id="taser-and-oc-spray">Taser and OC spray</h3>
+<p>These work much like the pistol: turn them on, make sure they are charged, and reconnect through the headset if they do not connect. Turn them off the same way at the end of a session.</p>
+</section>
+</section>
+<section id="opxr-app" class="level2">
+<h2 class="anchored" data-anchor-id="opxr-app">OPXR App</h2>
+<p><strong>Where to find settings</strong></p>
+<ul>
+<li><strong>App settings:</strong> tap the <strong>gear</strong> icon next to the <strong>Review</strong> tab.</li>
+<li><strong>User settings:</strong> open the <strong>User</strong> tab. It appears whenever a headset is connected.</li>
+</ul>
+<p>The most important and frequently used settings are:</p>
+<ol type="1">
+<li><strong>Physical space</strong> (app settings): leave it set to a large number. Use <strong>Space offset</strong> to shift and rotate the virtual environment to fit the room.</li>
+<li><strong>Launch requirements</strong> (app settings): start-area requirement ON. Weapons OFF unless every item is on and paired.</li>
+<li><strong>Health points</strong> (app settings &gt; <strong>Incapacitation</strong>): sets player and NPC health. Give players infinite HP so the scene runs until you end it, instead of the player “dying”.</li>
+</ol>
+<p>ALERRT has no standard study settings. Set these for each study based on its protocol.</p>
+<section id="brief-the-participant" class="level3">
+<h3 class="anchored" data-anchor-id="brief-the-participant">Brief the participant</h3>
+<p>Do this before the trackers and headset go on.</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Important
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Keep the briefing short. Depending on the study, participants cannot be told much about the scenario ahead of time. Check the study’s protocol for what you are allowed to say.</p>
+</div>
+</div>
+<p>What you can tell participants, depending on the study or use:</p>
+<ol type="1">
+<li><strong>Hand trackers:</strong> “We’re putting on hand trackers so we can see where your hands are in the play space.”</li>
+<li><strong>What they will see:</strong> “When you put the headset on, you should be in a warehouse.”</li>
+<li><strong>Movement:</strong> they may move around a little, but <strong>no running or fast walking</strong> unless the scenario prompts it.</li>
+<li><strong>Boundary:</strong> stay inside the boundary. It appears in the headset when they get too close to the edge.</li>
+</ol>
+</section>
+<section id="getting-into-the-headset" class="level3">
+<h3 class="anchored" data-anchor-id="getting-into-the-headset">Getting into the headset</h3>
+<p>Do this yourself before the participant puts the headset on.</p>
+<ol type="1">
+<li>Use your hands as controllers. Make an “OK” (👌) hand gesture to select the <strong>OP-2</strong> app in the VIVE library. The pinch of your pointer finger and thumb is what makes the selection.</li>
+<li>Find the white box that says <strong>“Look here”</strong>.</li>
+<li>Look into the box and hold your gaze until it fills to join the session.</li>
+</ol>
+</section>
+<section id="fit-the-headset" class="level3">
+<h3 class="anchored" data-anchor-id="fit-the-headset">Fit the headset</h3>
+<ol type="1">
+<li>Loosen the headset strap all the way.</li>
+<li>Let the participant place the headset on their face so it sits comfortably.</li>
+<li>Tighten the strap until they say it feels secure on their head.</li>
+</ol>
+</section>
+<section id="player-setup" class="level3">
+<h3 class="anchored" data-anchor-id="player-setup">Player setup</h3>
+<ol type="1">
+<li>When a headset joins, the player appears on the tablet. Use their menu to set player model and equipment.</li>
+<li>Put both trackers on the participant: hand tracker on the <strong>right</strong> hand and rifle tracker on the <strong>left</strong>, no matter which hand is dominant. See <a href="#wrist-trackers">Wrist trackers</a>.</li>
+</ol>
+</section>
+<section id="calibrate-the-pistol" class="level3">
+<h3 class="anchored" data-anchor-id="calibrate-the-pistol">Calibrate the pistol</h3>
+<ol type="1">
+<li>Ask the participant which hand they shoot with (their <strong>dominant hand</strong>).</li>
+<li>On the tablet, open the <strong>User</strong> tab and set the pistol to that hand, left or right. The pistol will not calibrate properly if this is wrong.</li>
+<li>Have the participant <strong>look down at their feet</strong> until the calibration bubble fills.</li>
+<li>The headset switches to pass-through. A <strong>red flashing dash</strong> appears at the top center of the headset.</li>
+<li>Cue the participant to <strong>shoot at the three crosshairs</strong> the same way they would in real life.</li>
+<li>If they are gripping the pistol correctly (touching the conductive screw), the shot sends them <strong>back into the warehouse</strong>, and the gun should line up better with their grip.</li>
+</ol>
+<p>If the shot does not send them back to the warehouse, check their grip. Their hand must be touching the conductive screw.</p>
+<p>If problems continue and they stay stuck in pass-through, either:</p>
+<ul>
+<li>have them <strong>look at their feet</strong> to return to the warehouse, then try again, or</li>
+<li><strong>take over the headset</strong> yourself and <strong>disconnect and reconnect the pistol</strong>.</li>
+</ul>
+</section>
+<section id="starting-a-scenario" class="level3">
+<h3 class="anchored" data-anchor-id="starting-a-scenario">Starting a scenario</h3>
+<ol type="1">
+<li>Select a scenario from the <strong>Scenarios</strong> tab on the tablet. All scenarios can be customized.</li>
+<li>Have the participant look around for the square, colored start area and stand in it. The scenario description shows its color.</li>
+<li>Choose what to do with the pistol: have them holster or pocket it, <strong>OR</strong> hold it yourself and hand it over after the scene starts.</li>
+</ol>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Important
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>If the participant holds the pistol while the scene loads, it will not appear in their hand correctly. If the gun is missing after loading, have them re-grip it.</p>
+</div>
+</div>
+<ol start="4" type="1">
 <li>Launch the scene.</li>
 </ol>
 </section>
 <section id="controlling-the-scenario" class="level3">
 <h3 class="anchored" data-anchor-id="controlling-the-scenario">Controlling the scenario</h3>
-<p>You can control NPC actions through a radial menu by selecting characters, this also works for players as well.</p>
-<p>When ending the scenario, you will be asked to save the after-action review or not.</p>
+<p>Tap an NPC on the tablet to open its radial menu. This also works for players. From there you can:</p>
+<ul>
+<li><strong>Change demeanor:</strong> how the NPC behaves.</li>
+<li><strong>Give objects or weapons.</strong></li>
+<li><strong>Move:</strong> send the NPC to a point on the map. Depending on your settings, you may need to <strong>double tap</strong> the spot where you want them to go. You can change this to a single tap in the settings.</li>
+<li><strong>Flee:</strong> make the NPC run away.</li>
+</ul>
 </section>
+<section id="ending-the-scenario" class="level3">
+<h3 class="anchored" data-anchor-id="ending-the-scenario">Ending the scenario</h3>
+<ol type="1">
+<li>With the participant still in the scenario, press <strong>End</strong>.</li>
+<li>When asked whether to save, choose <strong>Save</strong>.</li>
+</ol>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Important
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Always save the after-action review after <strong>every</strong> participant. The after-action review is where all of the study data lives.</p>
+</div>
+</div>
+</section>
+<section id="after-action-reviews" class="level3">
+<h3 class="anchored" data-anchor-id="after-action-reviews">After-action reviews</h3>
+<ol type="1">
+<li>Open the <strong>Review</strong> tab in the app.</li>
+<li>Tap a saved review to open its playback.</li>
+<li>Use the bar on the left side of the screen to look at different parts of the recording.</li>
+</ol>
+<p><strong>Metrics</strong> is the view used most for ALERRT studies. It shows the timing and sequence of events.</p>
+</section>
+</section>
+<section id="shutting-down" class="level2">
+<h2 class="anchored" data-anchor-id="shutting-down">Shutting down</h2>
+<p>Power off the equipment first, then the laptop and router.</p>
+<ol type="1">
+<li><strong>Headset:</strong> hold the button on the back until the lights start to “waterfall”. Keep holding until it fully shuts down. The lights stay off once it is off.</li>
+<li><strong>Wrist trackers:</strong> hold the button directly under the two lights. They will flash blue, then shut down.</li>
+<li><strong>Pistol (Glock):</strong> hold the small button by the light on the bottom of the gun until the light goes out. (The light is only on if the gun was used.)
+<ul>
+<li><strong>Empty the green gas (every session):</strong> remove the magazine. Point the end <strong>opposite the fill valve</strong> (the end that goes into the gun) away from yourself and others, since that is where the gas comes out. Then press the brown metal button on that same end until all the gas and pressure are released.</li>
+</ul></li>
+<li><strong>Taser and OC spray:</strong> turn off the same way as the pistol.</li>
+<li><strong>Ring controllers (wands):</strong> nothing to do. They power off on their own after a period of inactivity.</li>
+<li><strong>Laptop:</strong> once all equipment is off, shut down the laptop.</li>
+<li><strong>Router:</strong> unplug it.</li>
+<li><strong>Chargers:</strong> put all chargers back in their storage boxes.</li>
+<li><strong>Pack the case:</strong> return each item to its foam cutout in the Pelican case.</li>
+</ol>
+<p><strong>Painting tape:</strong> if the room allows it, leave the tape up. The map works best when the room stays the same, so you will not need to remap next session.</p>
+<p>Charge everything before a session. If the pistols or wrist trackers run low during a session, use the charging cords in the kit.</p>
 </section>
 </section>
 <section id="creating-a-scenario" class="level1">
 <h1>Creating a scenario</h1>
-<p>The best way to do this is to just play around with it. Look at the characters and props available. Select the items and characters you place, see what menus pop up. Here are some videos available. When finishing a custom scene, make sure you place the scenario cameras in places around the scene you think would be helpful. Most of the time I didn’t really need this feature, but you have to place your cameras to save and complete creating a scene. Just hold down anywhere on your map, go to the camera tab, and tap each red camera. When they turn blue, they have been “placed”.</p>
-<div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/_RoQI-_gBdQ" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
-<div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/zdoGhplpDCM" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
-</section>
-<section id="faq" class="level1">
-<h1>FAQ</h1>
-<p>Most issues were usually solved by just turning the headset, laptop, and equipment off, and launching OPXR again.</p>
+<p>The best way to learn this is to watch the official videos, then play around with it. Select the items and characters you place and see what menus pop up.</p>
 <div class="callout callout-style-default callout-note no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Support.operatorxr.com login
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-7" class="callout-7-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Go to <a href="support.operatorxr.com">support.operatorxr.com</a>, you can either make an account, or use mine just ask. This page will have every resource you need to understand and operate the system.</p>
-</div>
-</div>
-</div>
-<div class="callout callout-style-default callout-note no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon no-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Exporting videos of scenes
+<span class="screen-reader-only">Note</span>OP-2 Create video
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div id="callout-8" class="callout-8-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>The only way to do this so far is by screen recording through the tablet.</p>
+<div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/_RoQI-_gBdQ" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
 </div>
 </div>
 </div>
 <div class="callout callout-style-default callout-note no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Changing from wrist trackers to wands
+<span class="screen-reader-only">Note</span>OP-2 Setting up LOS Attack video
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div id="callout-9" class="callout-9-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/zdoGhplpDCM" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
+</div>
+</div>
+</div>
+<section id="step-1-choose-an-environment" class="level3">
+<h3 class="anchored" data-anchor-id="step-1-choose-an-environment">Step 1: Choose an environment</h3>
+<ol type="1">
+<li>Open the <strong>Create</strong> tab on the tablet.</li>
+<li>Pick where the map comes from:
+<ul>
+<li><strong>Library:</strong> premade maps. This is much easier and the best place to start.</li>
+<li><strong>Sketch tool:</strong> build your own map from scratch.</li>
+</ul></li>
+<li>Select an environment, then choose <strong>Load environment</strong>. The map will generate.</li>
+</ol>
+</section>
+<section id="step-2-fill-in-the-setup-tab" class="level3">
+<h3 class="anchored" data-anchor-id="step-2-fill-in-the-setup-tab">Step 2: Fill in the Setup tab</h3>
+<p>The environment opens on the <strong>Setup</strong> tab.</p>
+<ol type="1">
+<li><strong>Name:</strong> enter a name for the scenario.</li>
+<li><strong>Description:</strong> optional.</li>
+<li><strong>Width and depth:</strong> set the size of the space.</li>
+<li><strong>Start area (required):</strong> add a start area. The participant must stand in this box before the scenario begins, which keeps the start the same for every participant.</li>
+</ol>
+</section>
+<section id="step-3-add-characters" class="level3">
+<h3 class="anchored" data-anchor-id="step-3-add-characters">Step 3: Add characters</h3>
+<p>Characters are NPCs. They can simply be present in the scene, or the tablet operator can control them during the scenario.</p>
+<ol type="1">
+<li>In the <strong>Characters</strong> tab, place a character on the map.</li>
+<li>Customize it: move and rotate it into position, set its demeanor, and set what it does as the scenario plays out (for example, an NPC can begin to aim a gun at a user when they see them).</li>
+</ol>
+<p>Characters use up a lot of the scenario’s <strong>budget</strong>. Only add the characters you need.</p>
+</section>
+<section id="step-4-add-items-and-props" class="level3">
+<h3 class="anchored" data-anchor-id="step-4-add-items-and-props">Step 4: Add items and props</h3>
+<p>Use the remaining tabs to add <strong>items</strong>, <strong>distractions</strong>, <strong>decals</strong>, and more. Explore them to see what is available.</p>
+</section>
+<section id="step-5-place-cameras-and-save" class="level3">
+<h3 class="anchored" data-anchor-id="step-5-place-cameras-and-save">Step 5: Place cameras and save</h3>
+<p>Cameras are required. They record the scene from different angles for the after-action review.</p>
+<ol type="1">
+<li>Hold down anywhere on the map and open the <strong>Camera</strong> tab.</li>
+<li>Tap each red camera until it turns blue. Blue means placed. You must place every camera to save.</li>
+<li>Place cameras where they give <strong>different perspectives</strong>. This helps later when watching the after-action review.</li>
+<li>Save the scenario.</li>
+</ol>
+<p>Saved scenarios appear in the <strong>Scenarios</strong> tab. Select one there to run participants through it (see <a href="#starting-a-scenario">Starting a scenario</a>).</p>
+</section>
+</section>
+<section id="faq" class="level1">
+<h1>FAQ</h1>
+<p>Most issues are solved by turning the headset, laptop, and equipment off, then launching OPXR again.</p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Support.operatorxr.com login
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-10" class="callout-10-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Go to <a href="https://support.operatorxr.com" target="_blank">support.operatorxr.com</a> and create an account. This page has every resource you need to understand and operate the system.</p>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-11-contents" aria-controls="callout-11" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Exporting videos of scenes
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-11" class="callout-11-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>The OPXR app does not have an export option yet. The only way to get video of a scene is to screen-record it on the instructor tablet, then send the recording to another device.</p>
+<ol type="1">
+<li><strong>Start recording:</strong> on the tablet, drag down from the top-right corner of the screen (where the battery is shown) to open the settings menu. Expand the quick-action menu and tap the <strong>screen recorder</strong> tool.</li>
+<li><strong>While recording:</strong> a control bar appears where you can pause or stop the recording.</li>
+<li>Connect the tablet to a Wi-Fi network that your other device can also join (for example, Texas State Wi-Fi).</li>
+<li>Open the recording and share it with <strong>Quick Share</strong>. You can either:
+<ul>
+<li><strong>Scan the QR code</strong> with the other device (easiest), or</li>
+<li><strong>Copy the link</strong> and open it on the other device.</li>
+</ul></li>
+</ol>
+<p><strong>Important:</strong> switch the tablet back to <strong>ALERRT1</strong> before the next session. The tablet must be on the same network as the headsets and laptop.</p>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Changing from wrist trackers to wands
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-12" class="callout-12-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/3B0MH_pmufs" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
 </div>
 </div>
 </div>
 <div class="callout callout-style-default callout-note no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-13-contents" aria-controls="callout-13" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-I don’t see the lobby bar while in OPXR app headset
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-10" class="callout-10-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Make sure everything is on the same WiFi signal! Sometimes the WiFi swaps automatically.</p>
-</div>
-</div>
-</div>
-<div class="callout callout-style-default callout-note no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-11-contents" aria-controls="callout-11" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon no-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Issues with pistol / equipment not connecting
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-11" class="callout-11-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Turn it all off, then on again. If the issue persists, before joining the OPXR warehouse lobby by looking into the session name, turn around and look into the cog wheel to access the equipment. Make sure your equipment is connected or here you can reconnect.<br>
-</p><div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/OYlZzWkWnPI" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div><p></p>
-</div>
-</div>
-</div>
-<div class="callout callout-style-default callout-note no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon no-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Settings on the laptop aren’t populating while headset is connected
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-12" class="callout-12-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Make sure you have “USB” selected in device settings for the method of connection.</p>
-</div>
-</div>
-</div>
-<div class="callout callout-style-default callout-note no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-13-contents" aria-controls="callout-13" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon no-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-I want to use the rifle
+<span class="screen-reader-only">Note</span>I don’t see the lobby bar while in OPXR app headset
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div id="callout-13" class="callout-13-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Make sure every device is on <strong>ALERRT1</strong>. Wi-Fi sometimes switches on its own.</p>
+</div>
+</div>
+</div>
+<div id="faq-equipment" class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Issues with pistol / equipment not connecting
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-14" class="callout-14-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>Turn everything off, then on again.</li>
+<li>Still failing? Before joining the OPXR warehouse lobby, turn around and look into the <strong>cog wheel</strong> to check or reconnect equipment.</li>
+</ol>
+<div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/OYlZzWkWnPI" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Settings on the laptop aren’t populating while headset is connected
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-15" class="callout-15-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>In VB Console, go to <strong>Device Settings</strong> and make sure the connection method is set to <strong>USB</strong>.</p>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-16-contents" aria-controls="callout-16" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Map export failed
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-16" class="callout-16-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Redo the map from <a href="#step-1-clear-the-old-tracking-map">Step 1</a>.</p>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-17-contents" aria-controls="callout-17" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>I want to use the rifle
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-17" class="callout-17-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>This video will teach you how to set up users with different equipment systems.</p>
 <div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/aIdKWdHzsk0" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
@@ -692,13 +1144,14 @@ I want to use the rifle
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy
