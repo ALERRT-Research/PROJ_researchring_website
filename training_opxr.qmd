@@ -2,154 +2,464 @@
 title: "Operator XR Virtual Reality"
 format: html
 toc: true
+toc-depth: 2
 ---
+
+How to set up and run the Operator XR OP-2 kit at ALERRT.
+
+-   **Done this before?** Use the [Quick Guide](#quick-guide).
+-   **First time?** Start at [Hardware](#hardware) and follow each section in order.
+-   **Something not working?** Go to the [FAQ](#faq).
+
+The user interface and other parts of the kit may change, but setup stays consistent. Check the support app for any issues.
+
+# Quick Guide
+
+::: panel-tabset
+## Before you start
+
+- [ ] All equipment charged (headsets, spare batteries, wrist trackers, and pistol)
+- [ ] Green gas for the pistol
+- [ ] Colored painting tape, if the room is plain or has reflective floors
+
+## Power on
+
+- [ ] Laptop on and plugged in
+- [ ] Router on, legs open and facing upward
+- [ ] Laptop, headsets, and instructor tablet all on **ALERRT1**
+
+## New map
+
+**Only do this for a new area.**
+
+- [ ] Headset to laptop by USB. In VB Console \> Device Settings: connection method **USB**, then **Clear Tracking Map**
+- [ ] Unplug, and within about 10 seconds point the headset toward "North"; let it boot
+- [ ] Walk the room slowly to map it, then one final lap
+- [ ] In the headset: Settings \> Boundary \> reset Floor height
+- [ ] Face "North" and hold the power button 5 full seconds (lights waterfall off) to save the map
+- [ ] Reconnect by USB, power on, **Export**, and rename the map
+- [ ] Load the map: Groups tab \> double click your group \> double click the Map version numbers \> Browse \> pick the map \> Apply (one headset only? Skip this)
+
+**Same area as last time?** Skip this tab and go to **Run a session**.
+
+**Going back to an area you already mapped?** Do not make a new map. Go to Groups tab \> double click your group \> double click the Map version numbers \> Browse \> pick the saved map \> Apply, then wait for the headset(s) to update.
+
+## Run a session
+
+- [ ] Turn on both wrist trackers (L/R button)
+- [ ] Fill the pistol magazine with green gas (can upside down, 2–3 seconds), load it, and cock the gun
+- [ ] Turn on the pistol and any other equipment you will use (green light; touch the grip screw for blue)
+- [ ] OPXR settings: start-area requirement ON, Weapons OFF unless every item is on
+- [ ] Brief the participant: hand trackers, warehouse, no running, and stay in the boundary (only what the study allows)
+- [ ] "OK" pinch to open OP-2, then gaze into the "Look here" box
+- [ ] Fit the headset: loosen fully, participant puts it on, tighten until they say it is secure
+- [ ] Both trackers on: hand tracker on the right hand, rifle tracker on the left, no matter which hand is dominant
+- [ ] Tablet: set up the player
+- [ ] Ask which hand they shoot with and set the pistol to that hand in the User tab
+- [ ] Calibrate the pistol: participant looks at their feet until the bubble fills, then shoots the three crosshairs
+- [ ] Participant in the square, colored start area, pistol holstered or handed over after load
+- [ ] Launch the scene and control NPCs from the radial menu
+- [ ] Press **End** and **save** the after-action review (every participant)
+
+## Pack up
+
+- [ ] Headset, wrist trackers, pistol, taser, and OC spray off (hold each power button until the lights go out)
+- [ ] Empty the green gas from the magazine (brown button), with the end opposite the fill valve pointed away from you
+- [ ] Laptop shut down, router unplugged
+- [ ] Chargers back in their storage boxes
+- [ ] Each item back in its foam cutout in the Pelican case
+:::
 
 # Hardware
 
--   Headset: VIVE Focus 3
+Everything is kept in **one Pelican case**, with foam cutouts for most of the equipment.
 
--   Wrist Tracker: VIVE Wrist Tracker
+```{=html}
+<style>
+.compact-table .table { font-size: 0.85rem; margin-bottom: 0.75rem; }
+.compact-table .table thead th,
+.compact-table .table tbody td { padding: 0.2rem 0.75rem; line-height: 1.35; }
+.compact-table .table p { margin: 0; }
+</style>
+```
 
--   Wands:\
-    Controller for VIVE XR/Focus Series (L)\
-    Controller for VIVE XR/Focus Series (R)
+:::: {.callout-note collapse="true" icon="false"}
+## What's in the kit
+
+::: compact-table
+| Item | Qty |
+|:-----------------------------------------------------------------|:--------|
+| Headset: VIVE Focus 3 | 2 |
+| Headset batteries | 4 |
+| Wrist tracker: VIVE Wrist Tracker | 4 |
+| Pistol (Glock), runs on green gas | 2 |
+| Wands (ring controllers): Controller for VIVE XR/Focus Series (L) and (R) | 4 |
+| Taser | 2 |
+| OC spray | 2 |
+| Laptop (runs the VB Console app) | 1 |
+| Instructor tablet (runs the OPXR app) | 1 |
+| Router (hexagon shaped, network **ALERRT1**) | 1 |
+| USB cable for headset to laptop (green tape) | 1 |
+| Charging dock for headset batteries | 1 |
+| Charging cords for the pistols and wrist trackers | Several |
+:::
+
+ALERRT has rifles for the system, but they are not stored in the kit.
+::::
 
 # Software
 
-The tablet will always ask you to update when powering on, there is no need to.
+-   **VB Console (VBC):** runs on the laptop. Used for headset settings and maps.
+-   **OPXR app:** runs on the instructor tablet. Used to set up players and run scenarios.
+-   **OP-2 app:** runs in the headset. Used to join the session.
 
-Any updates available will be handled by OPXR.
+The tablet will always ask you to update when powering on. There is no need to. Any updates available will be handled by OPXR.
 
 # Setup & Start
 
 ## Pre-setup
 
--   Ensure all equipment is charged.
--   Ensure you have extra CO2 canisters.
--   Turn on router, headsets, instructor tablet, and laptop.
--   MAKE SURE they are all on the same WiFi signal from the router.
--   Always have some various colors of masking tape on hand if the room seems very bland, has few recognizable patterns, reflective floors, furniture, wall decor, etc.
+1.  Make sure all equipment is charged.
+2.  Make sure you have green gas for the pistol.
+3.  Bring several colors of painting tape. If the room is plain (few recognizable patterns, reflective floors, or little furniture or wall decor), mark the floor and walls with it.
+
+## Power on and connect
+
+1.  Turn on the laptop and plug it in so it does not shut down during mapping. Most power cords in the kit are labeled.
+2.  Plug in the router (hexagon shaped) and open its legs facing upward.
+3.  Connect the laptop to **ALERRT1** (the router's Wi-Fi), not another Wi-Fi network.
+4.  Power on a headset: hold the button on the back for about 5 seconds until white lights appear.
+    -   No lights? Check the battery. Spare batteries can charge on the dock the whole time.
+5.  Turn on the instructor tablet and make sure it is on **ALERRT1** too.
+
+::: callout-important
+The laptop, headsets, and instructor tablet must all be on **ALERRT1**. Devices sometimes switch networks on their own. Check this first if anything will not connect.
+:::
 
 ## Map the play space
 
-::: callout-tip
-If you are setting up a **NEW** play area start here, otherwise, turn everything on and play!
-:::
+Only do this when setting up a **NEW** play area. Same area as last time? Turn everything on and go to [Turn on devices](#turn-on-devices).
 
-### Step 1: Use the laptop to clear the current tracking map from the headset
+Going back to an area you already mapped? See [Switch back to a saved map](#switch-back-to-a-saved-map).
 
-1.  Open VBC on the laptop and connect the headset.
+### Step 1: Clear the old tracking map
 
-2.  Select "Device Settings" and wait for the "Clear Tracking Map" button to be visible. Press it and wait for a success message.
-
-::: callout-tip
-It is helpful to have the laptop and headset with you while in the center of the play space **BEFORE** accepting the success message. It will immediately begin booting up the headset.
-:::
-
-3.  Accept the success message and disconnect the headset. Allow the headset to boot and place you in the lobby. You can remove the headset.
+1.  Connect the headset to the laptop with the green-tape USB cable.
+2.  Open **VB Console** and select **Device Settings** on the left.
+3.  Set **Device connection method** to **USB**.
+4.  Wait for the **Clear Tracking Map** button to be visible. Select it and wait for the success message.
+5.  Accept the message and unplug the USB cable.
 
 ### Step 2: Map the area
 
-1.  Remove the headset and "paint" the room. Slowly walking through your space, let the front of the headset "see" where you are, what's on the ground, what's on the walls.
+1.  Within about 10 seconds of unplugging, point the headset toward where you want "North". This is where the menu will appear **every time** this map is loaded.
+2.  Let the headset fully boot and place the menu.
+3.  "Paint" the room. Walk the edges slowly, waving the headset up and down so the front of it sees what is on the floor and walls.
+4.  At each corner and edge, point the headset toward the center of the room.
+5.  Make one final lap, then return to where you can see the menu.
 
 ### Step 3: Set the floor height
 
-1.  Put the headset on, navigate to Settings \> Boundary \> Reset Floor Level \> Reset. Follow the steps shown.
+1.  Put the headset on. Pinch your index finger and thumb to select **Settings**.
+2.  Select **Boundary**, then reset **Floor height**.
+3.  In the see-through view, select **Reset**.
+4.  Push the arrow down to the floor. Do this physically: move your hand as if you are pushing down on the barrier until you tap the real ground.
+5.  Select **Apply**.
 
 ### Step 4: Save, export, and import the new map
 
-1.  Power off the headset. Wait a few seconds. Power the headset back on. Plug it back into the laptop.
-2.  In the laptop VBC program go to device settings and wait for the export button to appear, then select it.
-3.  Rename the new map to something applicable.
-4.  For single-person scenarios, with only one headset being used, you can just jump into scenarios. There is no need to push the map to the headset not being used.
-5.  Now, you can either import the new map to a device group that has been created. Or, you can import the map into the headsets directly.
-    -   For groups: navigate to the group tab, double click your group, and assign your new map with the browse button under map version. Now, make sure your map version numbers all match.
-    -   For direct upload: navigate to the enroll tab, select your map under import map, and import.
+1.  Face the menu ("North") and hold the power button 5 full seconds until the lights waterfall off. This saves the map.
+2.  Plug the headset back into the laptop.
+3.  Power it on. In VB Console, go to **Device Settings**, wait for the **Export** button to appear, and select it.
+4.  Wait for the success message. If it fails, redo the map from [Step 1](#step-1-clear-the-old-tracking-map).
+5.  In the **Maps** tab, rename the map by location or purpose.
+6.  Load the map onto the headsets:
+    -   **One headset only:** skip this and go to scenarios. There is no need to push the map to a headset that is not being used.
+    -   **Group:** Groups tab \> double click your group (or create one) \> double click the numbers under **Map version** \> **Browse** \> choose the map \> **Apply**. Make sure all map version numbers match.
+    -   **Direct:** Enroll tab \> **Import map** \> choose the map \> import.
+
+### Switch back to a saved map
+
+If you already mapped and exported a location, you do not need to map it again. Load the saved map instead.
+
+1.  Open **VB Console** on the laptop. Make sure the headset(s) are on and connected to **ALERRT1**.
+2.  Go to the **Groups** tab and double click the group you want.
+    -   You can use the same group over and over. We use the **Research** group and simply change the map as needed.
+3.  Double click the numbers under **Map version**.
+4.  Select **Browse** in the **Map version** row.
+5.  Choose the map you want, then select **Apply**.
+6.  Wait until the headset(s) finish updating to that map before you start.
+
+*Example: you mapped two locations and are using Map 2, but need to go back to Map 1. Open your group, select **Browse** in the Map version row, choose Map 1, and select **Apply**. The devices will update to it.*
 
 ## Turn on devices
 
-### Wrist Trackers
+### Wrist trackers
 
-::: callout-tip
-Most of the time I have only needed one wrist tracker for what we were doing, you can change what the dominant hand is in the OPXR app.
-:::
+1.  Press the L/R button on top of each tracker.
+2.  Trackers paired last session stay paired. They sleep on their own, but turn them off at the end of the session (see [Shutting down](#shutting-down)).
 
-Press the L/R button on top of the tracker. If your wrist trackers were paired last time you used the set, they will remain paired. These also sleep and turn off on their own.
+**Which hand**
+
+The system works best with both trackers on, one on each hand.
+
+-   **Hand tracker:** always goes on the **right** hand.
+-   **Rifle tracker:** always goes on the **left** hand.
+-   This does not change with the participant's dominant hand.
+-   Loop the tracker strap around either the **pinky** or the **thumb**.
+-   Whichever digit you use, turn the tracker so its **thicker part faces the person wearing it**. Which way you turn it depends on the digit you choose.
 
 ### Equipment
 
-::: callout-tip
-Most of the time I only ever used the pistol, so that was the only item I would need to turn on. In this case, just go to the settings in the OPXR app and turn Launch Requirements \> Weapons \> OFF.
+Turn on only the equipment you will use. To save battery, turn it off only when it will sit unused for a long time. You do not need to turn it off during short breaks.
+
+Only using the pistol? In the OPXR app settings, set Launch Requirements \> Weapons \> OFF. Otherwise, scenarios will not launch until every paired item is on.
+
+### Pistol (Glock)
+
+The pistol runs on **green gas**, the standard for this kit. It will not fire without gas in the magazine.
+
+The pistol can also take a CO2 cartridge, but green gas is the supported method here.
+
+::: {.callout-note collapse="true" icon="false"}
+## How to fill the magazine with green gas
+
+1.  **Remove the magazine.** With the gun pointed away from you, press the ridged button on the left side of the gun and release the magazine.
+2.  **Take off the bottom cover.** The bottom of the magazine has a plastic cover marked "GLOCK". Push the spring down using the plastic slider, then slide the cover off.
+3.  **Find the fill valve.** With the cover off, you will see a metal needle. This is where the green gas can connects.
+4.  **Fill it.** Hold the green gas can **upside down**, line its nozzle up with the needle, and press it into the magazine for **2–3 seconds** until it has enough pressure. If the two are not lined up, gas will not go in.
+5.  **Replace the cover.** Slide the plastic cover back on the same way it came off.
+6.  **Load the magazine** back into the gun.
+7.  **Cock the gun.** It must be cocked before it will fire after a refill.
 :::
 
-Turn on the equipment you will be using. Between use, I turn these items off to save battery.
+::: callout-important
+Empty the green gas at the end of **every** session. See [Shutting down](#shutting-down).
+:::
+
+**Turn on and connect the pistol**
+
+1.  **Turn it on:** hold down the small button by the light on the bottom of the gun until the light turns **green**. (Hold the same button to turn it off.)
+2.  **Check it is working:** touch the conductive screw on the grip. The light turns **blue**, which means the pistol is trying to appear in VR.
+
+| Light | Meaning |
+|:----------|:--------------------------------------------------------------|
+| Off | Pistol is off |
+| Green | On |
+| Blue | Conductive screw touched; pistol is connecting to VR |
+
+The pistol should connect to the system automatically. If it does not:
+
+1.  Make sure it is charged.
+2.  Make sure it is turned on (green light).
+3.  Reconnect it through the headset. See "Issues with pistol / equipment not connecting" in the [FAQ](#faq-equipment).
+
+### Taser and OC spray
+
+These work much like the pistol: turn them on, make sure they are charged, and reconnect through the headset if they do not connect. Turn them off the same way at the end of a session.
 
 ## OPXR App
 
-In the app settings you will be able to adjust plenty of things. The most important and frequently used are:
+**Where to find settings**
 
-1.  The physical space: I usually leave this alone set at a large number and artificially measure and adjust the space through the "space offset". The space offset will allow you to shift and rotate your virtual environment to fit your needs.
+-   **App settings:** tap the **gear** icon next to the **Review** tab.
+-   **User settings:** open the **User** tab. It appears whenever a headset is connected.
 
-2.  Launch requirements: This is the setting I mentioned earlier in the tip box. Here, I usually kept the start area requirement enabled, but disabled the weapons. This is because I wasn't using ALL of the equipment available or currently paired to the headset, which, without turning on each item, would block launching scenarios.
+The most important and frequently used settings are:
 
-::: callout-tip
-There is also a menu for setting up player and NPC health points which proved to be useful. I typically would give players infinite HP so that the scene could continue until I wanted it to end, instead of the player "dying".
+1.  **Physical space** (app settings): leave it set to a large number. Use **Space offset** to shift and rotate the virtual environment to fit the room.
+2.  **Launch requirements** (app settings): start-area requirement ON. Weapons OFF unless every item is on and paired.
+3.  **Health points** (app settings \> **Incapacitation**): sets player and NPC health. Give players infinite HP so the scene runs until you end it, instead of the player "dying".
+
+ALERRT has no standard study settings. Set these for each study based on its protocol.
+
+### Brief the participant
+
+Do this before the trackers and headset go on.
+
+::: callout-important
+Keep the briefing short. Depending on the study, participants cannot be told much about the scenario ahead of time. Check the study's protocol for what you are allowed to say.
 :::
+
+What you can tell participants, depending on the study or use:
+
+1.  **Hand trackers:** "We're putting on hand trackers so we can see where your hands are in the play space."
+2.  **What they will see:** "When you put the headset on, you should be in a warehouse."
+3.  **Movement:** they may move around a little, but **no running or fast walking** unless the scenario prompts it.
+4.  **Boundary:** stay inside the boundary. It appears in the headset when they get too close to the edge.
 
 ### Getting into the headset
 
-Use your hands as controllers and make an "o.k." (👌) hand gesture to select the OP-2 app in the VIVE library. The pinch motion with your pointer and thumb is what makes the selection. You should see a black zone with the tablet name (ALERRT) in a white box. Move the cursor with your gaze into the box, and fill it to select the session.
+Do this yourself before the participant puts the headset on.
+
+1.  Use your hands as controllers. Make an "OK" (👌) hand gesture to select the **OP-2** app in the VIVE library. The pinch of your pointer finger and thumb is what makes the selection.
+2.  Find the white box that says **"Look here"**.
+3.  Look into the box and hold your gaze until it fills to join the session.
+
+### Fit the headset
+
+1.  Loosen the headset strap all the way.
+2.  Let the participant place the headset on their face so it sits comfortably.
+3.  Tighten the strap until they say it feels secure on their head.
 
 ### Player setup
 
-When a headset joins your session you will see their user pop up in the tablet. They will have a menu available to adjust their player model, equipment, dominant hand, etc. Now, place a wrist tracker onto their dominant hand. I would usually just use one tracker, and adjust hand dominance in the user settings after they joined a session.
+1.  When a headset joins, the player appears on the tablet. Use their menu to set player model and equipment.
+2.  Put both trackers on the participant: hand tracker on the **right** hand and rifle tracker on the **left**, no matter which hand is dominant. See [Wrist trackers](#wrist-trackers).
 
-1.  Calibrate the pistol to the wrist tracker by using one of the user drop down menus to enable pass-through mode.
-2.  Instruct them to just aim at the wall, keeping the pistol sights aligned and level.
-3.  In another drop down menu, IF the wrist tracker and gun are on and working with a proper grip, you will be able to select the calibrate button.
-4.  Done. Now turn off pass-through.
+### Calibrate the pistol
+
+1.  Ask the participant which hand they shoot with (their **dominant hand**).
+2.  On the tablet, open the **User** tab and set the pistol to that hand, left or right. The pistol will not calibrate properly if this is wrong.
+3.  Have the participant **look down at their feet** until the calibration bubble fills.
+4.  The headset switches to pass-through. A **red flashing dash** appears at the top center of the headset.
+5.  Cue the participant to **shoot at the three crosshairs** the same way they would in real life.
+6.  If they are gripping the pistol correctly (touching the conductive screw), the shot sends them **back into the warehouse**, and the gun should line up better with their grip.
+
+If the shot does not send them back to the warehouse, check their grip. Their hand must be touching the conductive screw.
+
+If problems continue and they stay stuck in pass-through, either:
+
+-   have them **look at their feet** to return to the warehouse, then try again, or
+-   **take over the headset** yourself and **disconnect and reconnect the pistol**.
 
 ### Starting a scenario
 
-Now, just select a scenario. They are all customizable as well.
-
-1.  Instruct the participant to look around for a colored start area. The scenario description will show you the color and type of start area. They must stand in this box.
-2.  You have two options: if working with police who have holsters, or people with pockets, tell them to either holster the gun or pocket it. OR, hold onto the pistol for them until the scene starts. After the scene begins, hand them the gun.
+1.  Select a scenario from the **Scenarios** tab on the tablet. All scenarios can be customized.
+2.  Have the participant look around for the square, colored start area and stand in it. The scenario description shows its color.
+3.  Choose what to do with the pistol: have them holster or pocket it, **OR** hold it yourself and hand it over after the scene starts.
 
 ::: callout-important
-If you hold the gun while the scene loads, it will not populate in your hand correctly when the scene begins. If there is an issue immediately after loading with the gun not appearing, just instruct them to re-grip the gun.
+If the participant holds the pistol while the scene loads, it will not appear in their hand correctly. If the gun is missing after loading, have them re-grip it.
 :::
 
-3.  Launch the scene.
+4.  Launch the scene.
 
 ### Controlling the scenario
 
-You can control NPC actions through a radial menu by selecting characters, this also works for players as well.
+Tap an NPC on the tablet to open its radial menu. This also works for players. From there you can:
 
-When ending the scenario, you will be asked to save the after-action review or not.
+-   **Change demeanor:** how the NPC behaves.
+-   **Give objects or weapons.**
+-   **Move:** send the NPC to a point on the map. Depending on your settings, you may need to **double tap** the spot where you want them to go. You can change this to a single tap in the settings.
+-   **Flee:** make the NPC run away.
+
+### Ending the scenario
+
+1.  With the participant still in the scenario, press **End**.
+2.  When asked whether to save, choose **Save**.
+
+::: callout-important
+Always save the after-action review after **every** participant. The after-action review is where all of the study data lives.
+:::
+
+### After-action reviews
+
+1.  Open the **Review** tab in the app.
+2.  Tap a saved review to open its playback.
+3.  Use the bar on the left side of the screen to look at different parts of the recording.
+
+**Metrics** is the view used most for ALERRT studies. It shows the timing and sequence of events.
+
+## Shutting down
+
+Power off the equipment first, then the laptop and router.
+
+1.  **Headset:** hold the button on the back until the lights start to "waterfall". Keep holding until it fully shuts down. The lights stay off once it is off.
+2.  **Wrist trackers:** hold the button directly under the two lights. They will flash blue, then shut down.
+3.  **Pistol (Glock):** hold the small button by the light on the bottom of the gun until the light goes out. (The light is only on if the gun was used.)
+    -   **Empty the green gas (every session):** remove the magazine. Point the end **opposite the fill valve** (the end that goes into the gun) away from yourself and others, since that is where the gas comes out. Then press the brown metal button on that same end until all the gas and pressure are released.
+4.  **Taser and OC spray:** turn off the same way as the pistol.
+5.  **Ring controllers (wands):** nothing to do. They power off on their own after a period of inactivity.
+6.  **Laptop:** once all equipment is off, shut down the laptop.
+7.  **Router:** unplug it.
+8.  **Chargers:** put all chargers back in their storage boxes.
+9.  **Pack the case:** return each item to its foam cutout in the Pelican case.
+
+**Painting tape:** if the room allows it, leave the tape up. The map works best when the room stays the same, so you will not need to remap next session.
+
+Charge everything before a session. If the pistols or wrist trackers run low during a session, use the charging cords in the kit.
 
 # Creating a scenario
 
-The best way to do this is to just play around with it. Look at the characters and props available. Select the items and characters you place, see what menus pop up. Here are some videos available. When finishing a custom scene, make sure you place the scenario cameras in places around the scene you think would be helpful. Most of the time I didn't really need this feature, but you have to place your cameras to save and complete creating a scene. Just hold down anywhere on your map, go to the camera tab, and tap each red camera. When they turn blue, they have been "placed".
+The best way to learn this is to watch the official videos, then play around with it. Select the items and characters you place and see what menus pop up.
+
+::: {.callout-note collapse="true" icon="false"}
+## OP-2 Create video
 
 {{< video https://www.youtube.com/watch?v=_RoQI-_gBdQ >}}
+:::
+
+::: {.callout-note collapse="true" icon="false"}
+## OP-2 Setting up LOS Attack video
 
 {{< video https://www.youtube.com/watch?v=zdoGhplpDCM >}}
+:::
+
+### Step 1: Choose an environment
+
+1.  Open the **Create** tab on the tablet.
+2.  Pick where the map comes from:
+    -   **Library:** premade maps. This is much easier and the best place to start.
+    -   **Sketch tool:** build your own map from scratch.
+3.  Select an environment, then choose **Load environment**. The map will generate.
+
+### Step 2: Fill in the Setup tab
+
+The environment opens on the **Setup** tab.
+
+1.  **Name:** enter a name for the scenario.
+2.  **Description:** optional.
+3.  **Width and depth:** set the size of the space.
+4.  **Start area (required):** add a start area. The participant must stand in this box before the scenario begins, which keeps the start the same for every participant.
+
+### Step 3: Add characters
+
+Characters are NPCs. They can simply be present in the scene, or the tablet operator can control them during the scenario.
+
+1.  In the **Characters** tab, place a character on the map.
+2.  Customize it: move and rotate it into position, set its demeanor, and set what it does as the scenario plays out (for example, an NPC can begin to aim a gun at a user when they see them).
+
+Characters use up a lot of the scenario's **budget**. Only add the characters you need.
+
+### Step 4: Add items and props
+
+Use the remaining tabs to add **items**, **distractions**, **decals**, and more. Explore them to see what is available.
+
+### Step 5: Place cameras and save
+
+Cameras are required. They record the scene from different angles for the after-action review.
+
+1.  Hold down anywhere on the map and open the **Camera** tab.
+2.  Tap each red camera until it turns blue. Blue means placed. You must place every camera to save.
+3.  Place cameras where they give **different perspectives**. This helps later when watching the after-action review.
+4.  Save the scenario.
+
+Saved scenarios appear in the **Scenarios** tab. Select one there to run participants through it (see [Starting a scenario](#starting-a-scenario)).
 
 # FAQ
 
-Most issues were usually solved by just turning the headset, laptop, and equipment off, and launching OPXR again.
+Most issues are solved by turning the headset, laptop, and equipment off, then launching OPXR again.
 
 ::: {.callout-note collapse="true" icon="false"}
 ## Support.operatorxr.com login
 
-Go to [support.operatorxr.com](support.operatorxr.com), you can either make an account, or use mine just ask. This page will have every resource you need to understand and operate the system.
+Go to [support.operatorxr.com](https://support.operatorxr.com){target="_blank"} and create an account. This page has every resource you need to understand and operate the system.
 :::
 
 ::: {.callout-note collapse="true" icon="false"}
 ## Exporting videos of scenes
 
-The only way to do this so far is by screen recording through the tablet.
+The OPXR app does not have an export option yet. The only way to get video of a scene is to screen-record it on the instructor tablet, then send the recording to another device.
+
+1.  **Start recording:** on the tablet, drag down from the top-right corner of the screen (where the battery is shown) to open the settings menu. Expand the quick-action menu and tap the **screen recorder** tool.
+2.  **While recording:** a control bar appears where you can pause or stop the recording.
+3.  Connect the tablet to a Wi-Fi network that your other device can also join (for example, Texas State Wi-Fi).
+4.  Open the recording and share it with **Quick Share**. You can either:
+    -   **Scan the QR code** with the other device (easiest), or
+    -   **Copy the link** and open it on the other device.
+
+**Important:** switch the tablet back to **ALERRT1** before the next session. The tablet must be on the same network as the headsets and laptop.
 :::
 
 ::: {.callout-note collapse="true" icon="false"}
@@ -161,20 +471,28 @@ The only way to do this so far is by screen recording through the tablet.
 ::: {.callout-note collapse="true" icon="false"}
 ## I don't see the lobby bar while in OPXR app headset
 
-Make sure everything is on the same WiFi signal! Sometimes the WiFi swaps automatically.
+Make sure every device is on **ALERRT1**. Wi-Fi sometimes switches on its own.
 :::
 
-::: {.callout-note collapse="true" icon="false"}
+::: {#faq-equipment .callout-note collapse="true" icon="false"}
 ## Issues with pistol / equipment not connecting
 
-Turn it all off, then on again. If the issue persists, before joining the OPXR warehouse lobby by looking into the session name, turn around and look into the cog wheel to access the equipment. Make sure your equipment is connected or here you can reconnect.\
+1.  Turn everything off, then on again.
+2.  Still failing? Before joining the OPXR warehouse lobby, turn around and look into the **cog wheel** to check or reconnect equipment.
+
 {{< video https://www.youtube.com/watch?v=OYlZzWkWnPI >}}
 :::
 
 ::: {.callout-note collapse="true" icon="false"}
 ## Settings on the laptop aren't populating while headset is connected
 
-Make sure you have "USB" selected in device settings for the method of connection.
+In VB Console, go to **Device Settings** and make sure the connection method is set to **USB**.
+:::
+
+::: {.callout-note collapse="true" icon="false"}
+## Map export failed
+
+Redo the map from [Step 1](#step-1-clear-the-old-tracking-map).
 :::
 
 ::: {.callout-note collapse="true" icon="false"}
